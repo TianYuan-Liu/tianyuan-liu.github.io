@@ -205,31 +205,31 @@
       <a href="mailto:tianyuan.liu@csic.es">tianyuan.liu@csic.es</a>
       <div class="fl"><a href="https://scholar.google.com/citations?user=RGKxI9oAAAAJ" target="_blank" rel="noopener">Scholar</a><a href="https://orcid.org/0000-0002-8561-6239" target="_blank" rel="noopener">ORCID</a><a href="https://github.com/TianYuan-Liu" target="_blank" rel="noopener">GitHub</a></div>
       <a href="tianyuan_liu_cv.pdf">Curriculum vitae (PDF)</a>
-      <div class="upd">Updated September 2026</div>
+      <div class="upd">Updated November 2026</div>
     </div>
   </aside>
 
   <main>
     <section class="head">
       <h1>Research</h1>
-      <div class="lede">Three threads, one gap: between what a sequencer <i>reports</i> and
-        what a biologist can defend.</div>
+      <div class="lede">Three areas of work using sequencing, multi-omics and AI to
+        decode genomic and epigenomic function.</div>
     </section>
 
     
       <section class="th">
         <div class="tnum">01</div>
         <div>
-          <h2>Making transcriptome quality measurable</h2>
-          <div class="one">Every long-read pipeline reports a different number of isoforms, and none of them can tell you which ones are wrong.</div>
+          <h2>Benchmarking long-read transcriptomes</h2>
+          <div class="one">Long-read isoform pipelines often disagree on transcript models, making it difficult to separate real isoforms from artefacts.</div>
           <div class="pair">
             <div>
               <div class="clab">The problem</div>
-              <div class="ctxt">A real isoform and an artefact look identical in a long-read catalogue. Without a ground truth, &quot;40,000 novel isoforms&quot; is a claim, not a result.</div>
+              <div class="ctxt">True isoforms and technical artefacts can look identical in long-read transcriptome assemblies. Without a reliable ground truth, evaluating pipeline accuracy remains challenging.</div>
             </div>
             <div>
               <div class="clab b">What I built</div>
-              <div class="ctxt">TUSCO — genes with a single known isoform, so any extra call at one of them is a false discovery by construction. Quality becomes a number. It is now the evaluation layer inside SQANTI3.</div>
+              <div class="ctxt">TUSCO is a curated set of endogenous single-isoform control genes in human and mouse, where extra predicted isoforms give a direct measure of false discoveries. It is now integrated into SQANTI3 as an evaluation module.</div>
             </div>
           </div>
           <div class="out">
@@ -262,11 +262,11 @@
           <div class="pair">
             <div>
               <div class="clab">The problem</div>
-              <div class="ctxt">A catalogue says which isoforms exist, not why one is expressed. Native long reads carry methylation, nucleosomes and occupancy on the same molecule as the transcript.</div>
+              <div class="ctxt">Transcript catalogues show which isoforms exist, not how their expression is regulated. Native long-read epigenomic assays measure DNA methylation, nucleosome positioning and chromatin accessibility on the same single DNA molecule.</div>
             </div>
             <div>
               <div class="clab b">What I built</div>
-              <div class="ctxt">SQANTI-epi — one coordinate system for all of it, and a foundation model I am training on single-molecule epigenome data. It is judged under a protocol frozen before the numbers are seen.</div>
+              <div class="ctxt">SQANTI-epi provides quality control, benchmarking and regulatory-element annotation for single-molecule epigenomic reads, together with a foundation model trained on single-molecule chromatin data under a standardised evaluation protocol.</div>
             </div>
           </div>
           <div class="out">
@@ -294,16 +294,16 @@
       <section class="th">
         <div class="tnum">03</div>
         <div>
-          <h2>Making AI interpretation accountable</h2>
-          <div class="one">A language model will write you a beautiful biological story. That is exactly the problem.</div>
+          <h2>Evidence-grounded AI for multi-omics interpretation</h2>
+          <div class="one">Turning multi-omics results into biological insight requires connecting pathways and literature without relying on unverified LLM output.</div>
           <div class="pair">
             <div>
               <div class="clab">The problem</div>
-              <div class="ctxt">The last step of an omics study is the least controlled. A gene list becomes a narrative, judged on whether it sounds plausible rather than on the evidence under it.</div>
+              <div class="ctxt">Functional interpretation is often the most manual and subjective step of an omics study, and standard LLM summaries can sound plausible while citing inaccurate genes, pathways or publications.</div>
             </div>
             <div>
               <div class="clab b">What I built</div>
-              <div class="ctxt">TELLME and PaintOmics AI — agents that cite what they claim, keep only the links the data confirms, and delete every unsupported gene, PMID and functional claim before you see it.</div>
+              <div class="ctxt">TELLME and PaintOmics AI connect multi-omics results to pathways and literature, checking outputs against the underlying data and references so unsupported genes, citations and functional statements are filtered out.</div>
             </div>
           </div>
           <div class="out">
